@@ -1,0 +1,1 @@
+var e=document.getElementById(`menu`);e?.addEventListener(`click`,t=>{t.target.closest(`a`)&&e.matches(`:popover-open`)&&e.hidePopover()});var t=document.querySelector(`[data-hablemos-fija]`),n=document.querySelector(`[data-botones-heroe]`);t&&n&&new IntersectionObserver(([{isIntersecting:e}])=>t.toggleAttribute(`data-mostrar`,!e)).observe(n);

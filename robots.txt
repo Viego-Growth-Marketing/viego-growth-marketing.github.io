@@ -1,0 +1,6 @@
+# Todo se puede rastrear, también los rastreadores de IA: queremos salir en las respuestas de ChatGPT y otros asistentes.
+# /portal no se bloquea: lleva X-Robots-Tag: noindex y Google tiene que poder leerlo.
+User-agent: *
+Allow: /
+
+Sitemap: https://viego.es/sitemap.xml
